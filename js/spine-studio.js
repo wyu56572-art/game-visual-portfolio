@@ -89,7 +89,6 @@
       this.bgMode = 'grid';
       this.lastFrameTime = performance.now();
       this.isVisibleInViewport = true;
-      this.isFullscreen = false;
 
       // DOM refs
       this.shell = document.getElementById('spine-studio-shell');
@@ -192,7 +191,7 @@
       if (!('IntersectionObserver' in window) || !this.shell) return;
       const io = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-          this.isVisibleInViewport = entry.isIntersecting || this.isFullscreen;
+          this.isVisibleInViewport = entry.isIntersecting;
         });
       }, { rootMargin: '220px' });
       io.observe(this.shell);
@@ -228,20 +227,6 @@
 
       document.getElementById('spine-prev-rig')?.addEventListener('click', () => this.stepRig(-1));
       document.getElementById('spine-next-rig')?.addEventListener('click', () => this.stepRig(1));
-
-      const fsBtn = document.getElementById('spine-fullscreen-btn');
-      fsBtn?.addEventListener('click', () => {
-        this.isFullscreen = !this.isFullscreen;
-        this.shell.classList.toggle('is-fullscreen', this.isFullscreen);
-        document.body.classList.toggle('modal-open', this.isFullscreen);
-        fsBtn.textContent = this.isFullscreen ? '✕ 退出全屏' : '⛶ 全屏';
-        this.isVisibleInViewport = true;
-        setTimeout(() => this.resizeCanvas(true), 50);
-      });
-
-      window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && this.isFullscreen) fsBtn?.click();
-      });
 
       this.canvasWrap?.querySelectorAll('.bg-dot').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -340,7 +325,7 @@
       this.canvas.addEventListener('touchend', () => { dragging = false; });
 
       this.canvas.addEventListener('wheel', (e) => {
-        if (!this.isFullscreen && !e.ctrlKey && !e.shiftKey) return;
+        if (!e.ctrlKey && !e.shiftKey) return;
         e.preventDefault();
         this.adjustZoom(e.deltaY > 0 ? 0.9 : 1.11);
       }, { passive: false });

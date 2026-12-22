@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="yw-flame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b6b"/>
+      <stop offset="60%" stop-color="#ff6328"/>
+      <stop offset="100%" stop-color="#ffb82e"/>
+    </linearGradient>
+  </defs>
+  <!-- Exact chamfered .brand-sigil polygon -->
+  <polygon points="0,0 50,0 64,14 64,64 14,64 0,50" fill="url(#yw-flame)"/>
+  <!-- Subtle inner HUD edge highlight -->
+  <polygon points="2,2 49,2 62,15 62,62 15,62 2,49" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <!-- Geometric Chakra-style YW Monogram -->
+  <g fill="#ffffff">
+    <!-- Y -->
+    <polygon points="8.5,19 14.5,19 19.8,31.2 25.1,19 31.1,19 22.7,36.2 22.7,45.5 16.9,45.5 16.9,36.2"/>
+    <!-- W -->
+    <polygon points="31.8,19 37.3,19 40.3,36.8 43.7,24.5 47.9,24.5 51.3,36.8 54.3,19 59.8,19 54.6,45.5 49.0,45.5 45.8,33.6 42.6,45.5 37.0,45.5"/>
+  </g>
+</svg>
