@@ -919,7 +919,7 @@
     updateScrollState();
 
     const revealEls = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
+    if ('IntersectionObserver' in window && window.innerWidth > 680) {
       const io = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
@@ -927,7 +927,7 @@
             io.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+      }, { threshold: 0, rootMargin: '120px 0px 120px 0px' });
       revealEls.forEach((el) => io.observe(el));
     } else {
       revealEls.forEach((el) => el.classList.add('visible'));
