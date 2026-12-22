@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>虞伟华 YU WEIHUA · 游戏视觉设计作品集 2026</title>
+  <meta name="description" content="虞伟华（YU WEIHUA）游戏视觉设计师个人作品集：游戏UI系统、运营活动长图、游戏主视觉KV、商业化微信小游戏美术全案与Spine 2D实时动画特效展厅。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Rich Layered Game-Visual Ambient Canvas & Graphic Backdrops -->
+  <canvas id="ambient-fx-canvas" class="ambient-fx-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-halftone" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-flame" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-magenta" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-violet" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-cyan" aria-hidden="true"></div>
+
+  <!-- Top HUD Navigation -->
+  <header class="hud-nav" id="top-nav">
+    <div class="hud-nav-inner">
+      <a href="#hero" class="brand-lockup" aria-label="返回顶部">
+        <span class="brand-sigil">YW</span>
+        <span class="brand-text">
+          <strong>YU WEIHUA <em>// 26</em></strong>
+          <small>GAME VISUAL DESIGN ARCHIVE</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="作品集章节导航">
+        <a href="#ui-systems" class="nav-link" data-section="ui-systems"><span>01</span>游戏 UI</a>
+        <a href="#campaigns" class="nav-link" data-section="campaigns"><span>02</span>运营长图</a>
+        <a href="#key-visuals" class="nav-link" data-section="key-visuals"><span>03</span>主视觉 KV</a>
+        <a href="#minigames" class="nav-link" data-section="minigames"><span>04</span>小游戏美术</a>
+        <a href="#spine-studio" class="nav-link" data-section="spine-studio"><span>05</span>Spine 展厅</a>
+        <a href="#about" class="nav-link" data-section="about"><span>06</span>关于我</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-wechat-wrap">
+          <button type="button" class="btn-hud-mini" id="nav-wechat-btn" aria-expanded="false" aria-controls="wechat-qr-popover" title="扫码或复制微信联系">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3v3h-3zM19 14h2v2h-2zM14 19h2v2h-2zM18 18h3v3h-3z"/></svg>
+            <span>微信联系</span>
+          </button>
+
+          <!-- Harmonious Top-Right WeChat QR Popover -->
+          <div class="wechat-qr-popover" id="wechat-qr-popover" aria-hidden="true" role="dialog" aria-label="微信联系二维码">
+            <div class="qr-pop-head">
+              <div>
+                <span class="qr-pop-eyebrow">WECHAT CONTACT // 扫码加好友</span>
+                <strong>虞伟华 · YU WEIHUA</strong>
+              </div>
+              <button type="button" class="qr-pop-close" id="qr-pop-close" aria-label="关闭二维码">✕</button>
+            </div>
+
+            <div class="qr-frame-outer">
+              <div class="qr-white-mat">
+                <img src="assets/wechat-qr.png" alt="虞伟华微信二维码（可直接使用微信扫一扫）" width="220" height="220" draggable="false" />
+              </div>
+            </div>
+
+            <p class="qr-pop-hint">微信扫一扫直接添加 · loading...（湖北 武汉）</p>
+
+            <div class="qr-pop-footer">
+              <div class="qr-id-chip">
+                <span>ID</span>
+                <code>ywh2105612934</code>
+              </div>
+              <button type="button" class="qr-copy-btn" data-copy="ywh2105612934" data-copy-label="微信号">复制微信号</button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="nav-menu-toggle" id="mobile-menu-btn" aria-label="展开导航">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-links">
+      <a href="#hero">00 // 作品集封面</a>
+      <a href="#ui-systems">01 // 游戏 UI 完整系统</a>
+      <a href="#campaigns">02 // 运营长图视觉</a>
+      <a href="#key-visuals">03 // 游戏主视觉海报 KV</a>
+      <a href="#minigames">04 // 商业化小游戏美术全案</a>
+      <a href="#spine-studio">05 // Spine 2D 加密实时展厅</a>
+      <a href="#about">06 // 设计师介绍与联系</a>
+    </div>
+  </div>
+
+  <!-- Right Floating Chapter HUD Rail -->
+  <aside class="chapter-rail" aria-label="章节进度轨道">
+    <a href="#hero" class="rail-item active" data-section="hero" data-label="COVER"><span>00</span></a>
+    <a href="#ui-systems" class="rail-item" data-section="ui-systems" data-label="GAME UI"><span>01</span></a>
+    <a href="#campaigns" class="rail-item" data-section="campaigns" data-label="CAMPAIGN"><span>02</span></a>
+    <a href="#key-visuals" class="rail-item" data-section="key-visuals" data-label="KEY VISUAL"><span>03</span></a>
+    <a href="#minigames" class="rail-item" data-section="minigames" data-label="MINI-GAME"><span>04</span></a>
+    <a href="#spine-studio" class="rail-item" data-section="spine-studio" data-label="SPINE 2D"><span>05</span></a>
+    <a href="#about" class="rail-item" data-section="about" data-label="PROFILE"><span>06</span></a>
+  </aside>
+
+  <main>
+    <!-- ==========================================
+         00 // HERO COVER (High-Energy Game Poster Layout)
+    =========================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-watermark" aria-hidden="true">VISUAL // 2026</div>
+      <div class="hero-slash-ribbon" aria-hidden="true"></div>
+      <div class="deco-crosshair deco-cross-1" aria-hidden="true">+</div>
+      <div class="deco-crosshair deco-cross-2" aria-hidden="true">✦</div>
+
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="hero-top-telemetry">
+            <span class="status-chip">
+              <span class="pulse-dot"></span>
+              <span>PORTFOLIO 2026 // FLAME EDITION</span>
+            </span>
+            <span class="telemetry-coord">REC ● 60FPS // GAME ART &amp; VISUAL</span>
+          </div>
+
+          <div class="hero-title-group">
+            <p class="hero-eyebrow">✦ DESIGNER // 游戏美术 · 角色特效 · 游戏视觉 / UI</p>
+            <h1 class="hero-name">
+              <span class="name-cn">虞伟华</span>
+              <span class="name-en">YU WEIHUA</span>
+            </h1>
+            <div class="hero-role-bar">
+              <span class="role-slash">///</span>
+              <p class="hero-role">游戏视觉设计师 · 主视觉 / UI / 运营活动 / 动画设计</p>
+            </div>
+          </div>
+
+          <p class="hero-lead">
+            视觉传达专业背景 × 深度多品类玩家视角。完整呈现 <strong>2 套 RPG 游戏 UI 架构</strong>、<strong>双视图电竞/版本运营长图</strong>、<strong>13 幅高饱和游戏主视觉 KV</strong>、<strong>5 款商业化小游戏美术全案</strong>，以及内置加密预览的 <strong>78 组 Spine 2D 实时骨骼动效库</strong>。
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#ui-systems" class="btn-primary-slash">
+              <span>进入作品展馆</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#spine-studio" class="btn-secondary-hud">
+              <span class="live-dot"></span>
+              <span>直达 Spine 实时展厅</span>
+            </a>
+            <a href="#about" class="btn-ghost-hud">设计师档案 ↗</a>
+          </div>
+
+          <!-- Staggered Colored Mission Deck -->
+          <div class="hero-metrics">
+            <a href="#ui-systems" class="metric-card mc-1">
+              <span class="metric-idx">01 // UI</span>
+              <strong class="metric-val">02<em>套</em></strong>
+              <span class="metric-label">游戏 UI 全案</span>
+            </a>
+            <a href="#campaigns" class="metric-card mc-2">
+              <span class="metric-idx">02 // OPS</span>
+              <strong class="metric-val">02<em>组</em></strong>
+              <span class="metric-label">双模运营长图</span>
+            </a>
+            <a href="#key-visuals" class="metric-card mc-3">
+              <span class="metric-idx">03 // KV</span>
+              <strong class="metric-val">13<em>幅</em></strong>
+              <span class="metric-label">主视觉海报</span>
+            </a>
+            <a href="#minigames" class="metric-card mc-4">
+              <span class="metric-idx">04 // ART</span>
+              <strong class="metric-val">05<em>款</em></strong>
+              <span class="metric-label">小游戏美术</span>
+            </a>
+            <a href="#spine-studio" class="metric-card mc-5">
+              <span class="metric-idx">05 // 2D</span>
+              <strong class="metric-val">78<em>组</em></strong>
+              <span class="metric-label">Spine 动效</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: 4-Card Interlocking Key Visual Collage (HUD Bracket Frame) -->
+        <div class="hero-right">
+          <div class="hero-kv-showcase" id="hero-kv-showcase">
+            <span class="kv-frame-corner fc-tl" aria-hidden="true"></span>
+            <span class="kv-frame-corner fc-tr" aria-hidden="true"></span>
+            <span class="kv-frame-corner fc-bl" aria-hidden="true"></span>
+            <span class="kv-frame-corner fc-br" aria-hidden="true"></span>
+
+            <div class="hero-kv-stack" id="hero-kv-stack"></div>
+
+            <div class="hero-kv-footer">
+              <span class="kv-footer-dot"></span>
+              <span>FEATURED WORKS // CLICK TO INSPECT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic Hazard Marquee Ribbon -->
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>GAME UI ARCHITECTURE</span><i>✦</i>
+          <span>KEY VISUAL POSTER DESIGN</span><i>✦</i>
+          <span>ESPORTS &amp; LIVE-OPS CAMPAIGNS</span><i>✦</i>
+          <span>COMMERCIAL MINI-GAME ART</span><i>✦</i>
+          <span>PROTECTED SPINE 2D STUDIO</span><i>✦</i>
+          <span>AI-ASSISTED CONCEPT PIPELINE</span><i>✦</i>
+          <span>GAME UI ARCHITECTURE</span><i>✦</i>
+          <span>KEY VISUAL POSTER DESIGN</span><i>✦</i>
+          <span>ESPORTS &amp; LIVE-OPS CAMPAIGNS</span><i>✦</i>
+          <span>COMMERCIAL MINI-GAME ART</span><i>✦</i>
+          <span>PROTECTED SPINE 2D STUDIO</span><i>✦</i>
+          <span>AI-ASSISTED CONCEPT PIPELINE</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         01 // GAME UI SYSTEMS
+    =========================================== -->
+    <section class="portfolio-section section-theme-ui" id="ui-systems">
+      <div class="section-watermark" aria-hidden="true">INTERFACE // 01</div>
+      <div class="container">
+        <div class="chapter-hero-head reveal">
+          <span class="chapter-giant-num">01</span>
+          <div class="chapter-head-main">
+            <span class="chapter-kicker">CHAPTER 01 // INTERFACE ARCHITECTURE &amp; DESIGN SYSTEM</span>
+            <div class="chapter-title-row">
+              <h2 class="chapter-gradient-title">游戏 UI 视觉全案</h2>
+              <span class="chapter-framed-pill pill-gold">配色规范 ✦ 字体体系 ✦ 完整展板</span>
+            </div>
+            <p class="chapter-desc">两套气质截然不同的完整 RPG 游戏界面体系——从世界观情绪板、色彩字体规范到主页大厅、抽卡招募、养成详情与全套交互控件。点击右上角色卡可直接复制 Hex 色值，点击展板进入高清缩放审阅。</p>
+          </div>
+        </div>
+
+        <div id="ui-projects-container" class="ui-projects-stack"></div>
+      </div>
+    </section>
+
+    <div class="tactical-divider" aria-hidden="true">
+      <div class="tactical-stripe"></div>
+      <span>SECT.01 → SECT.02 // DUAL-MODE CAMPAIGN STAGE</span>
+      <div class="tactical-stripe"></div>
+    </div>
+
+    <!-- ==========================================
+         02 // OPERATIONAL CAMPAIGNS (Side-by-Side Dual Cards!)
+    =========================================== -->
+    <section class="portfolio-section section-theme-campaigns" id="campaigns">
+      <div class="section-watermark" aria-hidden="true">CAMPAIGN // 02</div>
+      <div class="container">
+        <div class="chapter-hero-head reveal">
+          <span class="chapter-giant-num">02</span>
+          <div class="chapter-head-main">
+            <span class="chapter-kicker">CHAPTER 02 // CAMPAIGN LONG-SCROLL &amp; SPREAD</span>
+            <div class="chapter-title-row">
+              <h2 class="chapter-gradient-title">运营长图视觉</h2>
+              <span class="chapter-framed-pill pill-flame">长图滚览 ⇄ 横版平铺</span>
+            </div>
+            <p class="chapter-desc">针对万像素级游戏运营长图打造「沉浸滚览视窗 + 横版平铺拆解」双栏并行对比体验：支持视窗内丝滑滚动与一键自动巡航，亦可即时切换横版拆解总览全局视觉结构。</p>
+          </div>
+        </div>
+
+        <div id="campaigns-container" class="campaigns-dual-grid"></div>
+      </div>
+    </section>
+
+    <div class="tactical-divider" aria-hidden="true">
+      <div class="tactical-stripe"></div>
+      <span>SECT.02 → SECT.03 // KEY VISUAL EDITORIAL GALLERY</span>
+      <div class="tactical-stripe"></div>
+    </div>
+
+    <!-- ==========================================
+         03 // KEY VISUAL POSTERS (Spotlight Hero + Rhythmic Cadence!)
+    =========================================== -->
+    <section class="portfolio-section section-theme-kv" id="key-visuals">
+      <div class="section-watermark" aria-hidden="true">KEY VISUAL // 03</div>
+      <div class="container">
+        <div class="chapter-hero-head reveal">
+          <span class="chapter-giant-num">03</span>
+          <div class="chapter-head-main">
+            <span class="chapter-kicker">CHAPTER 03 // KEY VISUAL POSTER COLLECTION · 13 ARTWORKS</span>
+            <div class="chapter-title-row">
+              <h2 class="chapter-gradient-title">游戏主视觉海报 KV</h2>
+              <span class="chapter-framed-pill pill-magenta">焦点主展 + 错落画廊节奏</span>
+            </div>
+            <p class="chapter-desc">横跨国风美学、科幻次元、潮趣派对与节庆贺岁四大视觉赛道。采用「首幅巨幕焦点 + 错落双栏/三栏交替节奏」编排，聚焦构图张力、角色群像调度、主题字效与光影氛围表现。</p>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" id="kv-filter-bar" role="tablist" aria-label="主视觉分类筛选"></div>
+        <div class="kv-editorial-flow" id="kv-grid"></div>
+      </div>
+    </section>
+
+    <div class="tactical-divider" aria-hidden="true">
+      <div class="tactical-stripe"></div>
+      <span>SECT.03 → SECT.04 // COMMERCIAL MINI-GAME PRODUCTION</span>
+      <div class="tactical-stripe"></div>
+    </div>
+
+    <!-- ==========================================
+         04 // WECHAT MINI-GAME ART PROJECTS
+    =========================================== -->
+    <section class="portfolio-section section-theme-minigames" id="minigames">
+      <div class="section-watermark" aria-hidden="true">MINI-GAME // 04</div>
+      <div class="container">
+        <div class="chapter-hero-head reveal">
+          <span class="chapter-giant-num">04</span>
+          <div class="chapter-head-main">
+            <span class="chapter-kicker">CHAPTER 04 // COMMERCIAL WECHAT MINI-GAME ART</span>
+            <div class="chapter-title-row">
+              <h2 class="chapter-gradient-title">商业小游戏美术全案</h2>
+              <span class="chapter-framed-pill pill-cyan">3 款已上线 · 2 款全案完结 · 54 张实机资产</span>
+            </div>
+            <p class="chapter-desc">深度参与 5 款商业化微信小游戏美术从 0 到 1 规范交付，覆盖卡通手绘塔防、3D 粘土养成、梦幻糖果消除、治愈等距农庄与萌猫流水线五大差异化画风；已上线项目提供微信小程序直达口令。</p>
+          </div>
+        </div>
+
+        <!-- 5-Game Cartridge Selector -->
+        <div class="minigame-tabs reveal" id="minigame-tabs" role="tablist" aria-label="小游戏项目切换"></div>
+
+        <!-- Active Mini-Game Detail Stage -->
+        <div class="minigame-stage reveal" id="minigame-stage"></div>
+      </div>
+    </section>
+
+    <div class="tactical-divider" aria-hidden="true">
+      <div class="tactical-stripe"></div>
+      <span>SECT.04 → SECT.05 // PROTECTED WEBGL SPINE 3.8 VAULT</span>
+      <div class="tactical-stripe"></div>
+    </div>
+
+    <!-- ==========================================
+         05 // PROTECTED INTERACTIVE SPINE 2D STUDIO (View-Only Vault!)
+    =========================================== -->
+    <section class="portfolio-section section-theme-spine" id="spine-studio">
+      <div class="section-watermark" aria-hidden="true">SPINE 2D // 05</div>
+      <div class="container">
+        <div class="chapter-hero-head reveal">
+          <span class="chapter-giant-num">05</span>
+          <div class="chapter-head-main">
+            <span class="chapter-kicker">CHAPTER 05 // REAL-TIME WEBGL ENGINE · 78 PROTECTED RIGS</span>
+            <div class="chapter-title-row">
+              <h2 class="chapter-gradient-title">Spine 2D 动效展厅</h2>
+              <span class="chapter-framed-pill pill-violet">🔒 加密资源仅限站内实时预览</span>
+            </div>
+            <p class="chapter-desc">将 Spine 3.8 WebGL 实时渲染器深度融入作品集，所有 <strong>78 组原创与项目骨骼</strong>（角色动作 / 召唤入场 / UI 交互 / 战斗与场景特效）均已封装为站内加密预览包，仅支持在线切换动作与检视骨骼结构，严防源文件下载与盗用。</p>
+          </div>
+        </div>
+
+        <div class="spine-studio-shell reveal" id="spine-studio-shell">
+          <!-- Left Catalog Sidebar -->
+          <aside class="spine-sidebar">
+            <div class="spine-sidebar-head">
+              <div class="spine-search-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                <input type="text" id="spine-search" placeholder="搜索 78 组动效（企鹅 / 烟花 / 卡牌 / 赛车）" autocomplete="off" />
+                <button type="button" id="spine-search-clear" class="search-clear" hidden>×</button>
+              </div>
+              <div class="spine-cat-tabs" id="spine-cat-tabs">
+                <button type="button" class="spine-cat-btn active" data-cat="featured">★ 精选推荐</button>
+                <button type="button" class="spine-cat-btn" data-cat="all">全部 78</button>
+                <button type="button" class="spine-cat-btn" data-cat="character">角色动作 12</button>
+                <button type="button" class="spine-cat-btn" data-cat="entrance">角色入场 5</button>
+                <button type="button" class="spine-cat-btn" data-cat="ui">UI 交互 34</button>
+                <button type="button" class="spine-cat-btn" data-cat="vfx">战斗特效 27</button>
+              </div>
+            </div>
+
+            <div class="spine-list-meta">
+              <span id="spine-list-count">显示 0 组动画</span>
+              <span class="spine-list-hint">点击即刻播放</span>
+            </div>
+
+            <div class="spine-rig-list" id="spine-rig-list" role="listbox" aria-label="Spine 动画列表"></div>
+
+            <div class="spine-vault-badge">
+              <span>🔒 版权加密资产 · 仅限本作品集在线预览</span>
+            </div>
+          </aside>
+
+          <!-- Main WebGL Stage & Controls -->
+          <div class="spine-stage-panel">
+            <!-- Stage Top Info Bar -->
+            <div class="spine-stage-header">
+              <div class="spine-active-meta">
+                <div class="spine-badges">
+                  <span class="spine-code-badge" id="spine-active-code">A-0011</span>
+                  <span class="spine-cat-badge" id="spine-active-cat">角色动作</span>
+                  <span class="spine-fmt-badge" id="spine-active-fmt">VAULT · SPINE 3.8</span>
+                </div>
+                <h3 class="spine-active-title" id="spine-active-title">加载 Spine 引擎中...</h3>
+                <p class="spine-active-desc" id="spine-active-desc">准备就绪后即可自由切换动作与检视骨骼</p>
+              </div>
+
+              <div class="spine-header-actions">
+                <button type="button" class="spine-icon-btn" id="spine-prev-rig" title="上一组骨骼">← 上一组</button>
+                <button type="button" class="spine-icon-btn" id="spine-next-rig" title="下一组骨骼">下一组 →</button>
+                <button type="button" class="spine-icon-btn spine-icon-btn-accent" id="spine-fullscreen-btn" title="全屏展厅">⛶ 全屏</button>
+              </div>
+            </div>
+
+            <!-- WebGL Viewport (Protected Read-Only Stage) -->
+            <div class="spine-canvas-wrap bg-grid-dark" id="spine-canvas-wrap">
+              <canvas id="spine-webgl-canvas"></canvas>
+              <canvas id="spine-debug-canvas"></canvas>
+
+              <!-- Subtle Anti-Theft Watermark Layer -->
+              <div class="spine-watermark-layer" aria-hidden="true">
+                <span>© YU WEIHUA · PREVIEW ONLY</span>
+                <span>© YU WEIHUA · PREVIEW ONLY</span>
+                <span>© YU WEIHUA · PREVIEW ONLY</span>
+                <span>© YU WEIHUA · PREVIEW ONLY</span>
+              </div>
+
+              <!-- Loading / Error Overlay -->
+              <div class="spine-status-overlay" id="spine-loading-overlay">
+                <div class="spinner-ring"></div>
+                <span id="spine-loading-text">正在解密并加载骨骼...</span>
+              </div>
+
+              <!-- Floating HUD Telemetry -->
+              <div class="canvas-hud-tl">
+                <span id="spine-hud-bones">BONES: --</span>
+                <span id="spine-hud-slots">SLOTS: --</span>
+                <span id="spine-hud-zoom">ZOOM: 100%</span>
+              </div>
+
+              <!-- Floating Camera & Render Quick Controls -->
+              <div class="canvas-hud-tr">
+                <div class="bg-swatch-group" title="切换舞台背景">
+                  <button type="button" class="bg-dot active" data-bg="grid" title="霓虹网格">网</button>
+                  <button type="button" class="bg-dot" data-bg="dark" title="深黑舞台">黑</button>
+                  <button type="button" class="bg-dot" data-bg="slate" title="中性灰舞台">灰</button>
+                  <button type="button" class="bg-dot" data-bg="checker" title="透明棋盘格">透</button>
+                </div>
+                <button type="button" class="hud-toggle-pill" id="spine-toggle-bones" title="显示骨骼绑定结构">骨骼线</button>
+                <button type="button" class="hud-toggle-pill active" id="spine-toggle-pma" title="切换预乘 Alpha 混合模式">PMA</button>
+                <button type="button" class="hud-toggle-pill" id="spine-zoom-out" title="缩小">−</button>
+                <button type="button" class="hud-toggle-pill" id="spine-zoom-in" title="放大">+</button>
+                <button type="button" class="hud-toggle-pill" id="spine-reset-view" title="自动居中适配">归位</button>
+              </div>
+
+              <!-- Interaction Hint -->
+              <div class="canvas-hud-bl">
+                左键拖拽移动视角 · 右侧按钮缩放 / 检视骨骼 · 资产受加密保护不可导出
+              </div>
+            </div>
+
+            <!-- Animation Action Pills & Skins Bar -->
+            <div class="spine-anim-bar">
+              <div class="spine-anim-group">
+                <span class="bar-label">动作切换 // ANIMATIONS</span>
+                <div class="spine-anim-pills" id="spine-anim-pills"></div>
+              </div>
+              <div class="spine-skin-group" id="spine-skin-group" hidden>
+                <span class="bar-label">皮肤 // SKINS</span>
+                <div class="spine-anim-pills" id="spine-skin-pills"></div>
+              </div>
+            </div>
+
+            <!-- Timeline Playback Bar -->
+            <div class="spine-timeline-bar">
+              <button type="button" class="play-btn" id="spine-play-btn" aria-label="播放/暂停">❚❚</button>
+              <button type="button" class="loop-btn active" id="spine-loop-btn" title="循环播放">↻ 循环</button>
+
+              <div class="timeline-track-wrap">
+                <input type="range" id="spine-scrubber" min="0" max="1000" value="0" aria-label="动画进度条" />
+                <div class="timeline-time" id="spine-time-readout">0.00s / 0.00s</div>
+              </div>
+
+              <div class="speed-group" id="spine-speed-group" aria-label="播放倍速">
+                <button type="button" class="speed-btn" data-speed="0.5">0.5x</button>
+                <button type="button" class="speed-btn active" data-speed="1">1.0x</button>
+                <button type="button" class="speed-btn" data-speed="1.5">1.5x</button>
+                <button type="button" class="speed-btn" data-speed="2">2.0x</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="tactical-divider" aria-hidden="true">
+      <div class="tactical-stripe"></div>
+      <span>SECT.05 → SECT.06 // DESIGNER PROFILE &amp; CONTACT</span>
+      <div class="tactical-stripe"></div>
+    </div>
+
+    <!-- ==========================================
+         06 // ABOUT ME & CONTACT
+    =========================================== -->
+    <section class="portfolio-section section-theme-about" id="about">
+      <div class="section-watermark" aria-hidden="true">DESIGNER // 06</div>
+      <div class="container">
+        <div class="chapter-hero-head reveal">
+          <span class="chapter-giant-num">06</span>
+          <div class="chapter-head-main">
+            <span class="chapter-kicker">CHAPTER 06 // DESIGNER DOSSIER &amp; CONTACT CONSOLE</span>
+            <div class="chapter-title-row">
+              <h2 class="chapter-gradient-title">关于设计师</h2>
+              <span class="chapter-framed-pill pill-flame">OPEN TO GAME STUDIO ROLES</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-grid reveal">
+          <!-- Left Holographic Dossier Card -->
+          <div class="dossier-card">
+            <div class="dossier-header">
+              <div class="dossier-avatar">
+                <span>YW</span>
+                <i class="avatar-ring"></i>
+              </div>
+              <div class="dossier-id">
+                <span class="dossier-label">DESIGNER // 设计师</span>
+                <h3>虞伟华 · YU WEIHUA</h3>
+                <p class="dossier-role">游戏视觉设计师 · 主视觉 / UI / 运营活动 / 动画设计</p>
+              </div>
+            </div>
+
+            <div class="dossier-direction">
+              <span class="dossier-label">DIRECTION // 发展方向</span>
+              <div class="direction-pills">
+                <span class="dp-flame">游戏美术</span>
+                <span class="dp-magenta">角色特效</span>
+                <span class="dp-cyan">游戏视觉 / UI</span>
+              </div>
+            </div>
+
+            <div class="dossier-bio">
+              <span class="dossier-label">BIOGRAPHY // 个人简介</span>
+              <p>
+                视觉传达设计专业，长期深度游玩 <strong>MOBA、FPS、动作、策略</strong>等多品类游戏，习惯从玩家视角拆解玩法节奏、角色表现与界面信息层级。
+              </p>
+              <p>
+                具备平面美术、角色与特效制作经验，参与过多款<strong>微信小程序游戏的美术落地</strong>，熟悉角色立绘、UI 图标、场景素材、动态特效及部分 3D 的制作与规范交付。
+              </p>
+              <p>
+                拥有品牌视觉、影视影像和 UI 设计基础，审美与画面把控能力扎实；能借助 <strong>AI 工具</strong>辅助创意发散、素材生成与动画制作，希望在游戏美术、角色特效或游戏视觉方向持续发展。
+              </p>
+            </div>
+
+            <div class="capability-grid">
+              <div class="cap-item cap-1">
+                <span>01</span>
+                <strong>游戏 UI 与规范体系</strong>
+                <small>世界观定调 / 界面架构 / 控件库</small>
+              </div>
+              <div class="cap-item cap-2">
+                <span>02</span>
+                <strong>主视觉 KV 与运营长图</strong>
+                <small>版本海报 / 电竞专题 / 营销转化</small>
+              </div>
+              <div class="cap-item cap-3">
+                <span>03</span>
+                <strong>商业小游戏美术全案</strong>
+                <small>场景立绘 / 图标界面 / 多端落地</small>
+              </div>
+              <div class="cap-item cap-4">
+                <span>04</span>
+                <strong>Spine 2D 动效与 AI 赋能</strong>
+                <small>角色骨骼 / 技能特效 / AI 协同提效</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Contact Console -->
+          <div class="contact-console">
+            <div class="console-top">
+              <span class="status-chip"><i class="pulse-dot"></i>AVAILABLE FOR OPPORTUNITIES</span>
+              <h3>欢迎联系交流与面试邀约</h3>
+              <p>期待加入热爱游戏与视觉表达的团队，共同打造令玩家眼前一亮的游戏美术与交互体验。点击下方卡片即可一键复制联系方式。</p>
+            </div>
+
+            <div class="contact-cards">
+              <div class="contact-card contact-card-wechat">
+                <div class="contact-card-head">
+                  <span class="contact-tag">WECHAT // 微信</span>
+                  <div class="email-actions">
+                    <button type="button" class="mini-copy-btn" data-copy="ywh2105612934" data-copy-label="微信号">复制微信号</button>
+                    <button type="button" class="mini-mail-btn" id="about-open-qr">扫码添加 ↗</button>
+                  </div>
+                </div>
+                <strong class="contact-value">ywh2105612934</strong>
+              </div>
+
+              <div class="contact-card contact-card-email">
+                <div class="contact-card-head">
+                  <span class="contact-tag">EMAIL // 邮箱</span>
+                  <div class="email-actions">
+                    <button type="button" class="mini-copy-btn" data-copy="2473444254@qq.com" data-copy-label="邮箱">复制邮箱</button>
+                    <a href="mailto:2473444254@qq.com" class="mini-mail-btn">发送邮件 ↗</a>
+                  </div>
+                </div>
+                <strong class="contact-value">2473444254@qq.com</strong>
+              </div>
+            </div>
+
+            <div class="console-summary">
+              <div>
+                <span>TOTAL SHOWCASE</span>
+                <strong>5 大核心模块 · 160+ 视觉与动效资产</strong>
+              </div>
+              <div>
+                <span>TOOLS &amp; PIPELINE</span>
+                <strong>Photoshop · Spine 2D · Figma · AE · Blender · AI Workflow</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>YU WEIHUA · 虞伟华</strong>
+        <span>© 2026 Game Visual Design Portfolio · 原创视觉与加密动效仅供阅览</span>
+      </div>
+      <div class="footer-right">
+        <span>快捷键：画廊内 ← / → 切换 · ESC 关闭 · 滚轮缩放</span>
+        <a href="#hero" class="back-top-btn">返回顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       GLOBAL HIGH-RES LIGHTBOX MODAL
+  =========================================== -->
+  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <div class="lightbox-info">
+          <span class="lightbox-counter" id="lightbox-counter">01 / 03</span>
+          <strong id="lightbox-title">作品标题</strong>
+          <span class="lightbox-res" id="lightbox-res"></span>
+        </div>
+        <div class="lightbox-tools">
+          <button type="button" class="lb-btn" id="lb-zoom-out" title="缩小">−</button>
+          <button type="button" class="lb-btn" id="lb-zoom-fit" title="适配屏幕">适配</button>
+          <button type="button" class="lb-btn" id="lb-zoom-100" title="放大查看细节">2×细节</button>
+          <button type="button" class="lb-btn" id="lb-zoom-in" title="放大">+</button>
+          <button type="button" class="lb-btn lb-close" id="lb-close" title="关闭 (ESC)">✕</button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage" id="lightbox-stage">
+        <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="上一张">‹</button>
+        <div class="lb-img-wrap" id="lb-img-wrap">
+          <img id="lightbox-img" src="" alt="" draggable="false" />
+        </div>
+        <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="下一张">›</button>
+      </div>
+
+      <div class="lightbox-bottombar">
+        <p id="lightbox-desc"></p>
+        <span class="lb-tip">滚轮缩放 · 放大后可按住左键拖拽浏览细节</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       WECHAT MINI-PROGRAM LAUNCH MODAL
+  =========================================== -->
+  <div class="wx-modal" id="wx-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="wx-backdrop" id="wx-backdrop"></div>
+    <div class="wx-dialog">
+      <button type="button" class="wx-close" id="wx-close" aria-label="关闭">✕</button>
+      <span class="wx-badge">WECHAT MINI-GAME // 已上线</span>
+      <h3 id="wx-modal-title">蛙巢保卫战</h3>
+      <p class="wx-guide">微信小程序专属直达口令如下。若您在<strong>微信内打开</strong>可直接尝试唤醒；若在<strong>电脑或外部浏览器</strong>查看，请点击下方按钮一键复制口令，粘贴发送至微信「文件传输助手」或任意聊天点击即可秒开试玩！</p>
+      <div class="wx-code-box">
+        <code id="wx-modal-link">#小程序://蛙巢保卫战/tBZI8hFxwvxrzQo</code>
+      </div>
+      <div class="wx-actions">
+        <button type="button" class="btn-primary-slash" id="wx-copy-btn">一键复制微信小游戏口令</button>
+        <a href="#" class="btn-secondary-hud" id="wx-direct-btn">微信端尝试直接跳转 ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Toast -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/vendor/spine-webgl-3.8.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/spine-catalog.js"></script>
+  <script src="js/spine-studio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

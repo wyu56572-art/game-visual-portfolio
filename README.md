@@ -1,2 +1,10 @@
-# game-visual-portfolio
-YU WEIHUA (虞伟华) · 2026 Game Visual Design Portfolio — UI Systems, Live-Ops Campaigns, 13 Key Visuals, 5 WeChat Mini-Games &amp; Protected WebGL Spine 3.8 Studio
+# 虞伟华 YU WEIHUA · 游戏视觉设计作品集 (2026)
+
+游戏视觉设计师个人互动作品集，涵盖：
+
+- **01 · 游戏 UI 视觉全案**：《星轨幻境》《绯庭夜行录》完整色彩/字体规范与高清展板
+- **02 · 运营长图视觉**：《英雄联盟·绽灵花宴》《无畏契约·裂隙锋芒杯》双栏「长图滚览 ⇄ 横版平铺拆解」
+- **03 · 游戏主视觉海报 KV**：13 幅国风美学 / 科幻次元 / 潮趣派对 / 节庆贺岁主视觉海报
+- **04 · 商业小游戏美术全案**：5 款微信小程序游戏共 54 张实机美术资产
+- **05 · Spine 2D 动效展厅**：内置 Spine 3.8 WebGL 加密实时播放器，在线互动预览 78 组角色、入场、UI 与战斗特效骨骼
+- **06 · 设计师档案与联系**：虞伟华 · YU WEIHUA（微信扫码与一键复制联系）

@@ -1,0 +1,4 @@
+preview-server.ps1
+*.bat
+.DS_Store
+Thumbs.db
