@@ -1,4 +1,4 @@
-// Protected Vault Spine 3.8 Catalog (100 Curated Rigs - Preview Only)
+// Protected Vault Spine 3.8 Catalog (100 Curated Rigs in 3 Groups - Preview Only)
 window.SPINE_CATALOG = [
     {
         "id":  "mon-ice-reaper",
@@ -21,14 +21,24 @@ window.SPINE_CATALOG = [
         "desc":  "SS阶东方妖怪角色：羽翼扇动与折扇施法节奏细腻，含5套完整战斗动作"
     },
     {
-        "id":  "mon-flame-mage",
-        "name":  "炽焰女法师 · 红发英雄",
-        "code":  "C-015",
+        "id":  "mon-orc-chief",
+        "name":  "赤焰战斧兽人酋长",
+        "code":  "C-016",
         "category":  "character",
         "featured":  true,
         "format":  "json",
-        "vault":  "e4de18ff7c20",
-        "desc":  "日系Q版高颜值火焰魔导士，发丝飘带与法杖联动自然，含5套战斗状态"
+        "vault":  "8fcb7d913a07",
+        "desc":  "SS阶重装狂战士：双段重斧劈砍与狂暴打击反馈，含6套完整动作"
+    },
+    {
+        "id":  "mon-lava-lord",
+        "name":  "熔岩炎魔领主",
+        "code":  "C-017",
+        "category":  "character",
+        "featured":  true,
+        "format":  "json",
+        "vault":  "54ad635b900f",
+        "desc":  "S阶元素巨魔领主：52骨骼驱动炽焰巨拳与厚重压迫感步态"
     },
     {
         "id":  "char-penguin",
@@ -151,34 +161,54 @@ window.SPINE_CATALOG = [
         "desc":  "昆虫关节驱动与弹跳攻击：待机 / 奔跑 / 攻击 / 受击 / 死亡"
     },
     {
-        "id":  "mon-orc-chief",
-        "name":  "赤焰战斧兽人酋长",
-        "code":  "C-016",
+        "id":  "mon-shadow-wyvern",
+        "name":  "暗影紫雷翼龙",
+        "code":  "C-015",
         "category":  "character",
         "featured":  false,
         "format":  "json",
-        "vault":  "8fcb7d913a07",
-        "desc":  "SS阶重装狂战士：双段重斧劈砍与狂暴打击反馈，含6套完整动作"
+        "vault":  "eef07129c128",
+        "desc":  "45骨骼紫雷飞龙角色：双翼柔性扇动、雷电扑击与受击动作极具张力"
     },
     {
-        "id":  "mon-lava-lord",
-        "name":  "熔岩炎魔领主",
-        "code":  "C-017",
-        "category":  "character",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "54ad635b900f",
-        "desc":  "S阶元素巨魔领主：52骨骼驱动炽焰巨拳与厚重压迫感步态"
-    },
-    {
-        "id":  "mon-paladin",
-        "name":  "圣光大剑黄金骑士",
+        "id":  "mon-lava-minotaur",
+        "name":  "熔岩烈焰牛头战神",
         "code":  "C-018",
         "category":  "character",
         "featured":  false,
         "format":  "json",
-        "vault":  "320234fd4323",
-        "desc":  "Q版黄金圣骑士角色，重剑挥砍蓄力与披风跟随层次分明"
+        "vault":  "f0089e3288fe",
+        "desc":  "熔岩重拳牛头人狂战士，厚重打击力量感与火焰拳套动态表现突出"
+    },
+    {
+        "id":  "mon-armored-shark",
+        "name":  "深海骨甲巨鲨领主",
+        "code":  "C-021",
+        "category":  "character",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "8ecc3f2ed00f",
+        "desc":  "全副深海骨甲武装的鲨鱼首领，轮廓凌厉、5套战斗动作干脆扎实"
+    },
+    {
+        "id":  "mon-tribal-shaman",
+        "name":  "部落图腾萨满酋长",
+        "code":  "C-027",
+        "category":  "character",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "4b2fd2a148e6",
+        "desc":  "34骨骼部落巫师角色，羽饰面具与施法晃动节奏极具卡通张力"
+    },
+    {
+        "id":  "mon-golem-archer",
+        "name":  "重弓魔像猎手",
+        "code":  "C-028",
+        "category":  "character",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "f0048e5b8071",
+        "desc":  "石甲紫纹重弓射手，拉弦蓄力与箭矢齐发动作层次分明"
     },
     {
         "id":  "mon-elf-archer",
@@ -199,16 +229,6 @@ window.SPINE_CATALOG = [
         "format":  "json",
         "vault":  "6a222ab5dfcb",
         "desc":  "39骨骼暗黑骨龙角色，翼膜柔性变形与盘旋俯冲攻击流畅"
-    },
-    {
-        "id":  "mon-clockwork",
-        "name":  "发条蒸汽机甲兵",
-        "code":  "C-021",
-        "category":  "character",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "2d20e6fcd834",
-        "desc":  "蒸汽朋克机械傀儡：38骨骼精准驱动齿轮发条与金属液压动作"
     },
     {
         "id":  "mon-thunder-eagle",
@@ -261,26 +281,6 @@ window.SPINE_CATALOG = [
         "desc":  "弯刀与海盗帽夸张动态喜剧表现，含5套角色动作"
     },
     {
-        "id":  "mon-ice-bear",
-        "name":  "寒冰结晶战熊",
-        "code":  "C-027",
-        "category":  "character",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "1521b8460b78",
-        "desc":  "四足冰霜巨兽骨骼，厚实拍击与奔跑重量感把控精准"
-    },
-    {
-        "id":  "mon-fire-wyrm",
-        "name":  "赤炎飞龙幼崽",
-        "code":  "C-028",
-        "category":  "character",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "ba3c780f0376",
-        "desc":  "呆萌赤红小火龙，振翅悬停与喷火攻击弹性十足"
-    },
-    {
         "id":  "mon-skull-knight",
         "name":  "重锤骷髅恶魔骑士",
         "code":  "C-029",
@@ -311,16 +311,6 @@ window.SPINE_CATALOG = [
         "desc":  "高燃PVP开战视觉焦点：烈焰燃烧VS主标含登场爆发与循环燃动双态"
     },
     {
-        "id":  "ui-result-cyber",
-        "name":  "赛博裂空结算光效",
-        "code":  "U-012",
-        "category":  "ui",
-        "featured":  true,
-        "format":  "json",
-        "vault":  "108a2aa6c052",
-        "desc":  "162骨骼高精度结算底效，含胜利爆发/循环与失败双套4段演出"
-    },
-    {
         "id":  "ui-dragon-chest",
         "name":  "紫金龙纹特权宝箱",
         "code":  "U-013",
@@ -331,14 +321,14 @@ window.SPINE_CATALOG = [
         "desc":  "商业化特权入口主视觉宝箱，紫金流光与宝石呼吸律动精致吸睛"
     },
     {
-        "id":  "ui-bubble-char",
-        "name":  "泡泡新手引导 · 角色",
-        "code":  "UI-01",
+        "id":  "ui-crown-victory",
+        "name":  "皇冠羽翼「胜利」动效",
+        "code":  "U-015",
         "category":  "ui",
         "featured":  true,
         "format":  "json",
-        "vault":  "ed84dbc15c7b",
-        "desc":  "《泡泡碎碎乐》新手教学引导角色：含待机 idle 与对话 speak"
+        "vault":  "186c0e9b9c3d",
+        "desc":  "32骨骼通关胜利标题演出：皇冠落位、羽翼展开与彩带星光一气呵成"
     },
     {
         "id":  "ui-gacha-shuffle",
@@ -349,6 +339,76 @@ window.SPINE_CATALOG = [
         "format":  "json",
         "vault":  "018251ced9fd",
         "desc":  "抽卡系统洗牌重排交互演出，节奏紧凑具爽感"
+    },
+    {
+        "id":  "vfx-fireworks",
+        "name":  "庆典烟花绽放特效",
+        "code":  "VFX-10",
+        "category":  "ui",
+        "featured":  true,
+        "format":  "json",
+        "vault":  "678ad99bc3c9",
+        "desc":  "包含升空与绽放阶段，适配通关庆典氛围"
+    },
+    {
+        "id":  "vfx-sakura",
+        "name":  "樱花飘落场景氛围",
+        "code":  "VFX-12",
+        "category":  "ui",
+        "featured":  true,
+        "format":  "json",
+        "vault":  "94703de7b460",
+        "desc":  "柔和花瓣随风轨迹飘落的唯美场景粒子"
+    },
+    {
+        "id":  "vfx-snow",
+        "name":  "冬雪飘落场景氛围",
+        "code":  "VFX-18",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "41850cde5095",
+        "desc":  "多景深雪花飘落循环天气特效"
+    },
+    {
+        "id":  "vfx-box-open",
+        "name":  "开箱爆发光效",
+        "code":  "VFX-06",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "64fe5c935008",
+        "desc":  "宝箱/抽卡开启瞬间的放射状高光爆发特效"
+    },
+    {
+        "id":  "vfx-stage-gift",
+        "name":  "庆典礼盒绽放特效",
+        "code":  "VFX-22",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "36902fd28031",
+        "desc":  "大礼盒弹跳开启与礼花绽放演出"
+    },
+    {
+        "id":  "vfx-cave-explore",
+        "name":  "洞穴纵深探索转场",
+        "code":  "VFX-21",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "355b41384591",
+        "desc":  "视差推进光束营造洞穴探索沉浸感"
+    },
+    {
+        "id":  "vfx-paopao1",
+        "name":  "泡泡爆裂粒子特效",
+        "code":  "VFX-05",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "73e3ff027d22",
+        "desc":  "《泡泡碎碎乐》消除瞬间泡泡炸裂与水滴粒子"
     },
     {
         "id":  "ui-card-unlock",
@@ -381,26 +441,6 @@ window.SPINE_CATALOG = [
         "desc":  "二进制 .skel 骨骼 · 卡册品级边框炫彩流光"
     },
     {
-        "id":  "ui-race-levelup",
-        "name":  "赛车升级演出",
-        "code":  "UI-09",
-        "category":  "ui",
-        "featured":  false,
-        "format":  "skel",
-        "vault":  "f56735a723f3",
-        "desc":  "二进制 .skel 骨骼 · 赛车改装升级高光动画"
-    },
-    {
-        "id":  "ui-race-idle",
-        "name":  "赛车完工待机动画",
-        "code":  "UI-11",
-        "category":  "ui",
-        "featured":  false,
-        "format":  "skel",
-        "vault":  "6c448e365c92",
-        "desc":  "二进制 .skel 骨骼 · 赛车组装完毕引擎怠速与车身反光"
-    },
-    {
         "id":  "ui-loading-dragon",
         "name":  "龙纹加载动画 I",
         "code":  "UI-12",
@@ -411,26 +451,6 @@ window.SPINE_CATALOG = [
         "desc":  "循环加载界面动画，兼具趣味性与顺滑过渡"
     },
     {
-        "id":  "ui-stage-letter",
-        "name":  "信件启封交互动画",
-        "code":  "UI-27",
-        "category":  "ui",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "e5651d81bd32",
-        "desc":  "包含打开 open / 展示 idle / 合上 close 三态交互"
-    },
-    {
-        "id":  "ui-curtain-blue",
-        "name":  "舞台蓝色幕布转场",
-        "code":  "UI-28",
-        "category":  "ui",
-        "featured":  false,
-        "format":  "skel",
-        "vault":  "3b962913c025",
-        "desc":  "二进制 .skel 骨骼 · 剧情与关卡帷幕开合转场"
-    },
-    {
         "id":  "ui-drum-settle",
         "name":  "庆典战鼓胜负结算",
         "code":  "U-014",
@@ -439,16 +459,6 @@ window.SPINE_CATALOG = [
         "format":  "json",
         "vault":  "e0d05647129a",
         "desc":  "国风双锤擂鼓结算动效，内置胜利欢庆 win 与惜败 lose 双态切换"
-    },
-    {
-        "id":  "ui-crown-victory",
-        "name":  "皇冠羽翼「胜利」动效",
-        "code":  "U-015",
-        "category":  "ui",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "186c0e9b9c3d",
-        "desc":  "32骨骼通关胜利标题演出：皇冠落位、羽翼展开与彩带星光一气呵成"
     },
     {
         "id":  "ui-banner-settle",
@@ -491,6 +501,16 @@ window.SPINE_CATALOG = [
         "desc":  "书法烫金「胜利」字效与环形光晕爆发，仪式感拉满"
     },
     {
+        "id":  "ui-defeat-seal",
+        "name":  "冷银「失败」结算印章",
+        "code":  "U-028",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "2954da3e226a",
+        "desc":  "冷银水墨风「失败」战局结算印章，与烫金「胜利」形成情绪反差"
+    },
+    {
         "id":  "ui-clear-ribbon",
         "name":  "「恭喜过关」彩带结算",
         "code":  "U-020",
@@ -499,6 +519,26 @@ window.SPINE_CATALOG = [
         "format":  "json",
         "vault":  "1d5eb9dc7650",
         "desc":  "橙金丝带与星彩联动标题，包含通关与结算共4套入场及待机状态"
+    },
+    {
+        "id":  "ui-challenge-clear",
+        "name":  "「挑战完成」星彩丝带标题",
+        "code":  "U-026",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "b2c20b1c1412",
+        "desc":  "高饱和红金星彩通关丝带标题，含2套弹出与待机结算动态"
+    },
+    {
+        "id":  "ui-reward-halo",
+        "name":  "圣光星芒奖励底效",
+        "code":  "U-027",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "2e0dc58c5219",
+        "desc":  "35骨骼放射状暖金圣光与星辉循环底效，适配抽卡及领奖弹窗"
     },
     {
         "id":  "ui-talisman-card",
@@ -541,6 +581,26 @@ window.SPINE_CATALOG = [
         "desc":  "31骨骼趣味断线重连动画，用角色踏云奔跑缓解玩家等待焦虑"
     },
     {
+        "id":  "ui-go-button",
+        "name":  "立体「GO」开战按压按钮",
+        "code":  "U-029",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "e5fcda44b3c2",
+        "desc":  "街机感立体橙金主按钮，内置3套呼吸、按压与弹起交互状态"
+    },
+    {
+        "id":  "ui-season-banner",
+        "name":  "国风武将赛季大礼横幅",
+        "code":  "U-030",
+        "category":  "ui",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "ccae127c069f",
+        "desc":  "34骨骼商业化赛季活动横幅，含入场 enter / 循环 loop / 退场 exit 三态"
+    },
+    {
         "id":  "sk-slash-flame",
         "name":  "烈焰赤金火刃斩击",
         "code":  "S-001",
@@ -565,10 +625,20 @@ window.SPINE_CATALOG = [
         "name":  "碧翠疾风月牙刀光斩",
         "code":  "S-003",
         "category":  "skill",
-        "featured":  true,
+        "featured":  false,
         "format":  "json",
         "vault":  "c28e3ac0fa4b",
         "desc":  "青翠疾风刃气搭配星尘拖尾，轻盈迅捷的刺客/剑士普攻连斩"
+    },
+    {
+        "id":  "sk-slash-gold",
+        "name":  "狂沙裂金弧月重斩",
+        "code":  "S-027",
+        "category":  "skill",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "88b7138846ba",
+        "desc":  "炽金沙尘弧月重刃刀光，与烈焰/雷霆/疾风构成完整四系斩击组"
     },
     {
         "id":  "sk-star-gear",
@@ -589,6 +659,86 @@ window.SPINE_CATALOG = [
         "format":  "json",
         "vault":  "027be4a5d827",
         "desc":  "116骨骼高密度冰焰粒子冲击技能，呈现强烈推进气浪与寒气迸发"
+    },
+    {
+        "id":  "vfx-reaper-ult",
+        "name":  "冰龙死神·寒霜传送门斩",
+        "code":  "V-014",
+        "category":  "skill",
+        "featured":  true,
+        "format":  "json",
+        "vault":  "167c1032b75c",
+        "desc":  "83骨骼角色与空间传送门特效一体化大招演出，动作与VFX高度融合"
+    },
+    {
+        "id":  "vfx-blackhole",
+        "name":  "黑洞漩涡吞噬特效",
+        "code":  "VFX-09",
+        "category":  "skill",
+        "featured":  true,
+        "format":  "json",
+        "vault":  "bf1a383dfcb6",
+        "desc":  "强吸引扭曲漩涡场景特效，层次感鲜明"
+    },
+    {
+        "id":  "vfx-orc-ult",
+        "name":  "赤焰酋长·血斧狂暴重劈",
+        "code":  "V-015",
+        "category":  "skill",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "e64150203b4f",
+        "desc":  "SS阶角色专属技能：暗红气焰环身与巨斧重劈震撼演出"
+    },
+    {
+        "id":  "vfx-dragon-ult",
+        "name":  "骨翼幼龙·幽冥绿焰法阵",
+        "code":  "V-016",
+        "category":  "skill",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "7a56c3510605",
+        "desc":  "40骨骼骨龙召唤脚下幽绿魔法阵与暗影焰火环绕演出"
+    },
+    {
+        "id":  "vfx-paladin-ult",
+        "name":  "黄金骑士·烈焰圣光爆发",
+        "code":  "V-017",
+        "category":  "skill",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "a60b4c3225f7",
+        "desc":  "40骨骼圣骑士高举圣剑引爆金焰气柱，英雄感十足"
+    },
+    {
+        "id":  "vfx-mecha-ult",
+        "name":  "蒸汽机甲·火箭喷射冲撞",
+        "code":  "V-018",
+        "category":  "skill",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "65e1e6d0ae40",
+        "desc":  "32骨骼机甲尾部火焰喷射与高速位移残影冲击演出"
+    },
+    {
+        "id":  "vfx-fox-clone",
+        "name":  "赤狐灯笼·三连影分身",
+        "code":  "V-019",
+        "category":  "skill",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "50dd3fb3cdb3",
+        "desc":  "125骨骼幻术分身大招：三影同步施法与灯笼灵火联动"
+    },
+    {
+        "id":  "sk-dark-paladin-ult",
+        "name":  "紫甲圣骑士·暗影剑气大招",
+        "code":  "S-039",
+        "category":  "skill",
+        "featured":  false,
+        "format":  "json",
+        "vault":  "9c5fca940163",
+        "desc":  "40骨骼暗影圣骑专属终结技：挥剑蓄力与暗紫剑气光环同步爆发"
     },
     {
         "id":  "sk-fire-sunwheel",
@@ -801,60 +951,30 @@ window.SPINE_CATALOG = [
         "desc":  "58骨骼多向斩痕交错爆裂，适合高速连击受击特效"
     },
     {
-        "id":  "vfx-cyan-lotus",
-        "name":  "青莲花瓣绽放圣阵",
-        "code":  "V-013",
-        "category":  "vfx",
-        "featured":  true,
+        "id":  "sk-blood-flame",
+        "name":  "猩红血焰裂爆大招",
+        "code":  "S-040",
+        "category":  "skill",
+        "featured":  false,
         "format":  "json",
-        "vault":  "9d440fbc5fb9",
-        "desc":  "111骨骼东方仙侠美学代表：青碧莲台层层舒展绽放与流光水波"
+        "vault":  "c23e655c1656",
+        "desc":  "39骨骼高密度赤红爆炎放射技能，瞬时视觉冲击与张力极强"
     },
     {
-        "id":  "vfx-reaper-ult",
-        "name":  "冰龙死神·寒霜传送门斩",
-        "code":  "V-014",
-        "category":  "vfx",
-        "featured":  true,
+        "id":  "vfx-flame-burst",
+        "name":  "炽焰爆燃火舌特效",
+        "code":  "V-020",
+        "category":  "skill",
+        "featured":  false,
         "format":  "json",
-        "vault":  "167c1032b75c",
-        "desc":  "83骨骼角色与空间传送门特效一体化大招演出，动作与VFX高度融合"
-    },
-    {
-        "id":  "vfx-blackhole",
-        "name":  "黑洞漩涡吞噬特效",
-        "code":  "VFX-09",
-        "category":  "vfx",
-        "featured":  true,
-        "format":  "json",
-        "vault":  "bf1a383dfcb6",
-        "desc":  "强吸引扭曲漩涡场景特效，层次感鲜明"
-    },
-    {
-        "id":  "vfx-fireworks",
-        "name":  "庆典烟花绽放特效",
-        "code":  "VFX-10",
-        "category":  "vfx",
-        "featured":  true,
-        "format":  "json",
-        "vault":  "678ad99bc3c9",
-        "desc":  "包含升空与绽放阶段，适配通关庆典氛围"
-    },
-    {
-        "id":  "vfx-dragon-crystal",
-        "name":  "龙晶圣物展示光效",
-        "code":  "VFX-11",
-        "category":  "vfx",
-        "featured":  true,
-        "format":  "json",
-        "vault":  "7bf4c132884f",
-        "desc":  "含 open / idle / close 三段完整圣物悬浮光效"
+        "vault":  "b45494acd23f",
+        "desc":  "原生3.7帧级火焰形态曲线，明暗火舌翻卷流畅自然"
     },
     {
         "id":  "vfx-boom1",
         "name":  "爆裂冲击波 I",
         "code":  "VFX-01",
-        "category":  "vfx",
+        "category":  "skill",
         "featured":  false,
         "format":  "json",
         "vault":  "416608c5ffd0",
@@ -864,140 +984,20 @@ window.SPINE_CATALOG = [
         "id":  "vfx-boom11",
         "name":  "高能爆炸特效 11",
         "code":  "VFX-02",
-        "category":  "vfx",
+        "category":  "skill",
         "featured":  false,
         "format":  "json",
         "vault":  "f31ec93a7a76",
         "desc":  "多层光圈叠加的高能爆炸特效动画"
     },
     {
-        "id":  "vfx-paopao1",
-        "name":  "泡泡爆裂粒子特效",
-        "code":  "VFX-05",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "73e3ff027d22",
-        "desc":  "《泡泡碎碎乐》消除瞬间泡泡炸裂与水滴粒子"
-    },
-    {
-        "id":  "vfx-box-open",
-        "name":  "开箱爆发光效",
-        "code":  "VFX-06",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "64fe5c935008",
-        "desc":  "宝箱/抽卡开启瞬间的放射状高光爆发特效"
-    },
-    {
-        "id":  "vfx-sakura",
-        "name":  "樱花飘落场景氛围",
-        "code":  "VFX-12",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "94703de7b460",
-        "desc":  "柔和花瓣随风轨迹飘落的唯美场景粒子"
-    },
-    {
-        "id":  "vfx-snow",
-        "name":  "冬雪飘落场景氛围",
-        "code":  "VFX-18",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "41850cde5095",
-        "desc":  "多景深雪花飘落循环天气特效"
-    },
-    {
         "id":  "vfx-broke-gold",
         "name":  "屏障破碎金光特效",
         "code":  "VFX-14",
-        "category":  "vfx",
+        "category":  "skill",
         "featured":  false,
         "format":  "json",
         "vault":  "5bd66e4c45d2",
         "desc":  "金色护盾/障碍物击碎时的爆闪碎片"
-    },
-    {
-        "id":  "vfx-cave-explore",
-        "name":  "洞穴纵深探索转场",
-        "code":  "VFX-21",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "355b41384591",
-        "desc":  "视差推进光束营造洞穴探索沉浸感"
-    },
-    {
-        "id":  "vfx-stage-gift",
-        "name":  "庆典礼盒绽放特效",
-        "code":  "VFX-22",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "36902fd28031",
-        "desc":  "大礼盒弹跳开启与礼花绽放演出"
-    },
-    {
-        "id":  "vfx-orc-ult",
-        "name":  "赤焰酋长·血斧狂暴重劈",
-        "code":  "V-015",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "e64150203b4f",
-        "desc":  "SS阶角色专属技能：暗红气焰环身与巨斧重劈震撼演出"
-    },
-    {
-        "id":  "vfx-dragon-ult",
-        "name":  "骨翼幼龙·幽冥绿焰法阵",
-        "code":  "V-016",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "7a56c3510605",
-        "desc":  "40骨骼骨龙召唤脚下幽绿魔法阵与暗影焰火环绕演出"
-    },
-    {
-        "id":  "vfx-paladin-ult",
-        "name":  "黄金骑士·烈焰圣光爆发",
-        "code":  "V-017",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "a60b4c3225f7",
-        "desc":  "40骨骼圣骑士高举圣剑引爆金焰气柱，英雄感十足"
-    },
-    {
-        "id":  "vfx-mecha-ult",
-        "name":  "蒸汽机甲·火箭喷射冲撞",
-        "code":  "V-018",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "65e1e6d0ae40",
-        "desc":  "32骨骼机甲尾部火焰喷射与高速位移残影冲击演出"
-    },
-    {
-        "id":  "vfx-fox-clone",
-        "name":  "赤狐灯笼·三连影分身",
-        "code":  "V-019",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "50dd3fb3cdb3",
-        "desc":  "125骨骼幻术分身大招：三影同步施法与灯笼灵火联动"
-    },
-    {
-        "id":  "vfx-flame-burst",
-        "name":  "炽焰爆燃火舌特效",
-        "code":  "V-020",
-        "category":  "vfx",
-        "featured":  false,
-        "format":  "json",
-        "vault":  "b45494acd23f",
-        "desc":  "原生3.7帧级火焰形态曲线，明暗火舌翻卷流畅自然"
     }
 ];

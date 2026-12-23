@@ -7,10 +7,9 @@
 // ============================================================
 (function () {
   const CAT_LABELS = {
-    character: '角色与异兽',
-    ui: 'UI 与结算',
-    skill: '技能与斩击',
-    vfx: '爆发与氛围'
+    character: '角色动作',
+    ui: 'UI 及场景效果',
+    skill: '技能效果'
   };
 
   function unscrambleBytes(data, keyStr) {
