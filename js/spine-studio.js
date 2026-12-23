@@ -7,10 +7,10 @@
 // ============================================================
 (function () {
   const CAT_LABELS = {
-    character: '角色动作',
-    entrance: '角色入场',
-    ui: 'UI 交互',
-    vfx: '战斗特效'
+    character: '角色与异兽',
+    ui: 'UI 与结算',
+    skill: '技能与斩击',
+    vfx: '爆发与氛围'
   };
 
   function unscrambleBytes(data, keyStr) {
@@ -486,8 +486,8 @@
 
       const anims = skeletonData.animations || [];
       if (anims.length > 0) {
-        const preferred = anims.find((a) => /^idle/i.test(a.name))
-          || anims.find((a) => /move all|open|animation/i.test(a.name))
+        const preferred = anims.find((a) => /^(idle|std|loop|win|ShengLi_1|animation_loop)/i.test(a.name))
+          || anims.find((a) => /move all|open|animation|enter/i.test(a.name))
           || anims[0];
         this.playAnimation(preferred.name, true);
       } else {

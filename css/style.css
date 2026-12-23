@@ -2534,8 +2534,8 @@ main, header, footer {
 .rig-item-bottom { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
 .rig-cat-tag { font-size: 10.5px; font-weight: 600; padding: 1px 7px; border-radius: 4px; }
 .rig-cat-character { color: #ffe072; background: rgba(255, 208, 38, 0.14); }
-.rig-cat-entrance  { color: #ff8dc4; background: rgba(255, 46, 136, 0.18); }
 .rig-cat-ui        { color: #7beeff; background: rgba(34, 211, 238, 0.15); }
+.rig-cat-skill     { color: #e2b8ff; background: rgba(168, 85, 247, 0.22); }
 .rig-cat-vfx       { color: #ffa074; background: rgba(255, 85, 38, 0.18); }
 .rig-fmt-pill { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); }
 
