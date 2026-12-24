@@ -143,14 +143,14 @@ window.PORTFOLIO_DATA = {
         tone: '荧光黄橘 · 潮酷街头'
       },
       spread: {
-        thumb: 'assets/thumb/zzz-spread.jpg?v=3',
-        full: 'assets/full/zzz-spread.jpg?v=3',
+        thumb: 'assets/thumb/zzz-spread.jpg?v=10',
+        full: 'assets/full/zzz-spread.jpg?v=10',
         res: '横版拆解图 · 9373 × 10208',
         label: '横版双列平铺拆解'
       },
       long: {
-        view: 'assets/full/zzz-long.jpg?v=3',
-        full: 'assets/full/zzz-long.jpg?v=3',
+        view: 'assets/full/zzz-long.jpg?v=10',
+        full: 'assets/full/zzz-long.jpg?v=10',
         res: '竖版原图 · 1500 × 6620',
         label: '竖版高清原图'
       }
@@ -170,14 +170,14 @@ window.PORTFOLIO_DATA = {
         tone: '黛青宣白 · 鎏金朱印'
       },
       spread: {
-        thumb: 'assets/thumb/genshin-spread.jpg',
-        full: 'assets/full/genshin-spread.jpg',
+        thumb: 'assets/thumb/genshin-spread.jpg?v=10',
+        full: 'assets/full/genshin-spread.jpg?v=10',
         res: '横版拆解图 · 9378 × 13773',
         label: '横版双列平铺拆解'
       },
       long: {
-        view: 'assets/full/genshin-long.jpg',
-        full: 'assets/full/genshin-long.jpg',
+        view: 'assets/full/genshin-long.jpg?v=10',
+        full: 'assets/full/genshin-long.jpg?v=10',
         res: '竖版原图 · 1500 × 8400',
         label: '竖版高清原图'
       }
