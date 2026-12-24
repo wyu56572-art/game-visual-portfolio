@@ -136,50 +136,50 @@ window.PORTFOLIO_DATA = {
       pillTheme: 'gold',
       title: '燃油音浪夜 · 第六街黑胶狂欢季',
       subtitle: 'ZENLESS ZONE ZERO // NITRO BEAT 2026',
-      desc: '潮酷霓虹街头风商业化运营长图与双列平铺拆解。以黑胶荧光黄、炽烈橘与赛博粉青构筑高辨识度新艾利都派对氛围，完整串联 S 级柏妮思返场主视觉、5.3 折特惠礼盒阶梯、累充邦布满赠进度条及三大限时玩法模块，兼顾强商业转化层级与潮流视觉冲击。',
+      desc: '全长 6,620 px 的潮酷霓虹街头风商业化运营长图与双列平铺拆解。以黑胶荧光黄、炽烈橘与赛博粉青构筑高辨识度新艾利都派对氛围，串联 S 级柏妮思返场主视觉、5.3 折特惠礼盒阶梯、累充邦布满赠进度条及三大限时玩法模块，兼顾强商业转化与潮流冲击力。',
       specs: {
-        longRes: '917 × 3914',
-        spreadRes: '1836 × 2000',
+        longRes: '1500 × 6620',
+        spreadRes: '9373 × 10208',
         tone: '荧光黄橘 · 潮酷街头'
       },
       spread: {
-        thumb: 'assets/thumb/zzz-spread.jpg',
-        full: 'assets/full/zzz-spread.jpg',
-        res: '横版拆解图 · 1836 × 2000',
+        thumb: 'assets/thumb/zzz-spread.jpg?v=3',
+        full: 'assets/full/zzz-spread.jpg?v=3',
+        res: '横版拆解图 · 9373 × 10208',
         label: '横版双列平铺拆解'
       },
       long: {
-        view: 'assets/thumb/zzz-long-view.jpg?v=2',
-        full: 'assets/full/zzz-long.jpg?v=2',
-        res: '竖版长图 · 917 × 3914',
-        label: '竖版沉浸长图'
+        view: 'assets/full/zzz-long.jpg?v=3',
+        full: 'assets/full/zzz-long.jpg?v=3',
+        res: '竖版原图 · 1500 × 6620',
+        label: '竖版高清原图'
       }
     },
     {
       id: 'genshin-lantern-rite',
       code: '02-B',
       game: '原神 GENSHIN IMPACT',
-      pill: '海灯节运营长图',
+      pill: '国风节庆长图',
       pillTheme: 'jade',
-      title: '岁华映宵 · 璃月海灯节特别活动',
-      subtitle: 'GENSHIN IMPACT // LANTERN RITE 2026',
-      desc: '东方雅韵国风海灯节主题运营长图与双列平铺拆解。以墨青鎏金、宣纸米白与朱红印章构建虚实交错的节庆呼吸节奏，完整串联闲云仙鹤主视觉、十连/四星自选/衣装 8 折礼遇、仙缘祈愿璃月群像及四大海灯节雅戏玩法与七日签到。',
+      title: '岁华映宵 · 璃月海灯节特别企划',
+      subtitle: 'LIYUE LANTERN RITE // VER 5.4 · 2026',
+      desc: '全长 8,400 px 的璃月海灯节国风二次元运营长图与双列平铺拆解。以黛青墨绿、宣纸暖白与朱红鎏金构建典雅东方画卷，完整串联闲云仙鹤主视觉、岁华十连与自选璃月四星礼遇、双期五星祈愿群像及四大节庆雅戏玩法，疏朗大气且极具节庆仪式感。',
       specs: {
-        longRes: '357 × 2000',
-        spreadRes: '762 × 1079',
-        tone: '墨青宣白 · 琉璃鎏金'
+        longRes: '1500 × 8400',
+        spreadRes: '9378 × 13773',
+        tone: '黛青宣白 · 鎏金朱印'
       },
       spread: {
         thumb: 'assets/thumb/genshin-spread.jpg',
         full: 'assets/full/genshin-spread.jpg',
-        res: '横版拆解图 · 762 × 1079',
+        res: '横版拆解图 · 9378 × 13773',
         label: '横版双列平铺拆解'
       },
       long: {
-        view: 'assets/thumb/genshin-long-view.jpg',
+        view: 'assets/full/genshin-long.jpg',
         full: 'assets/full/genshin-long.jpg',
-        res: '竖版长图 · 357 × 2000',
-        label: '竖版沉浸长图'
+        res: '竖版原图 · 1500 × 8400',
+        label: '竖版高清原图'
       }
     },
     {
