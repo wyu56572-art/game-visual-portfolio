@@ -129,8 +129,41 @@ window.PORTFOLIO_DATA = {
 
   campaigns: [
     {
-      id: 'lol-spirit-blossom',
+      id: 'zzz-nitro-beat',
+      featured: true,
       code: '02-A',
+      game: '绝区零 ZENLESS ZONE ZERO',
+      pill: '商业化活动长图',
+      pillTheme: 'gold',
+      title: '燃油音浪夜 · 第六街黑胶狂欢季',
+      subtitle: 'ZENLESS ZONE ZERO // NITRO BEAT 2026',
+      desc: '潮酷霓虹街头风商业化运营长图与双列平铺拆解。以黑胶荧光黄、炽烈橘与赛博粉青构筑高辨识度新艾利都派对氛围，完整串联 S 级柏妮思返场主视觉、5.3 折特惠礼盒阶梯、累充邦布满赠进度条及三大限时玩法模块，兼顾强商业转化层级与潮流视觉冲击。',
+      highlights: [
+        '主视觉冲击：S 级柏妮思返场 × 荧光街潮字效破版构图',
+        '商业化转化：¥68 / ¥30 / ¥18 阶梯礼盒 + 4 档累充邦布进度条',
+        '活动玩法区：音浪打碟试炼 / 零号空洞双倍 / 邦布盲盒机卡片化排布'
+      ],
+      specs: {
+        longRes: '917 × 3955',
+        spreadRes: '1836 × 2000',
+        tone: '荧光黄橘 · 潮酷街头'
+      },
+      spread: {
+        thumb: 'assets/thumb/zzz-spread.jpg',
+        full: 'assets/full/zzz-spread.jpg',
+        res: '横版拆解图 · 1836 × 2000',
+        label: '横版双列平铺拆解'
+      },
+      long: {
+        view: 'assets/thumb/zzz-long-view.jpg',
+        full: 'assets/full/zzz-long.jpg',
+        res: '竖版长图 · 917 × 3955',
+        label: '竖版沉浸长图'
+      }
+    },
+    {
+      id: 'lol-spirit-blossom',
+      code: '02-B',
       game: '英雄联盟 LEAGUE OF LEGENDS',
       pill: '版本活动长图',
       pillTheme: 'magenta',
@@ -157,7 +190,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'valorant-rift-vanguard',
-      code: '02-B',
+      code: '02-C',
       game: '无畏契约 VALORANT ESPORTS',
       pill: '电竞赛事长图',
       pillTheme: 'flame',

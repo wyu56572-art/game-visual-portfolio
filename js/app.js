@@ -431,58 +431,68 @@
     const autoScrollTimers = new Map();
 
     root.innerHTML = DATA.campaigns.map((camp) => `
-      <article class="campaign-dual-card camp-${camp.pillTheme} reveal" data-camp-id="${camp.id}">
-        <div class="camp-card-top">
-          <span class="camp-game-eyebrow">${camp.code} // ${camp.game}</span>
-          <span class="camp-type-pill camp-pill-${camp.pillTheme}">${camp.pill}</span>
-        </div>
-
-        <h3 class="camp-card-title">${camp.title}</h3>
-        <p class="camp-card-sub">${camp.subtitle}</p>
-        <p class="camp-card-desc">${camp.desc}</p>
-
-        <div class="camp-spec-strip">
-          <div class="camp-spec-box">
-            <span>长图分辨率</span>
-            <strong>${camp.specs.longRes}</strong>
-          </div>
-          <div class="camp-spec-box">
-            <span>横版拆解图</span>
-            <strong>${camp.specs.spreadRes}</strong>
-          </div>
-          <div class="camp-spec-box">
-            <span>视觉调性</span>
-            <strong>${camp.specs.tone}</strong>
-          </div>
-        </div>
-
-        <div class="camp-controls-row">
-          <div class="camp-mode-tabs" role="tablist" aria-label="视图模式切换">
-            <button type="button" class="mode-btn active" data-mode="long">长图滚览</button>
-            <button type="button" class="mode-btn" data-mode="spread">横版平铺拆解</button>
-          </div>
-          <div class="camp-right-actions">
-            <button type="button" class="campaign-action-btn camp-autoscroll-btn">▶ 自动巡航</button>
-            <button type="button" class="campaign-action-btn camp-lightbox-btn">全屏放大</button>
-          </div>
-        </div>
-
-        <div class="camp-viewport-wrap">
-          <!-- Stacked GPU Layers: ZERO display:none re-decode stutter! -->
-          <div class="camp-view-layer campaign-long-viewport is-active" data-panel="long">
-            <img src="${camp.long.view}" alt="${camp.title} 竖版长图" decoding="async" />
+      <article class="campaign-dual-card camp-${camp.pillTheme} ${camp.featured ? 'is-featured' : ''} reveal" data-camp-id="${camp.id}">
+        <div class="camp-info-col">
+          <div class="camp-card-top">
+            <span class="camp-game-eyebrow">${camp.code} // ${camp.game}</span>
+            <span class="camp-type-pill camp-pill-${camp.pillTheme}">${camp.pill}</span>
           </div>
 
-          <div class="camp-view-layer campaign-spread-view" data-panel="spread">
-            <img src="${camp.spread.thumb}" alt="${camp.title} 横版平铺拆解" decoding="async" />
+          <h3 class="camp-card-title">${camp.title}</h3>
+          <p class="camp-card-sub">${camp.subtitle}</p>
+          <p class="camp-card-desc">${camp.desc}</p>
+
+          ${camp.highlights && camp.highlights.length ? `
+            <ul class="camp-highlights">
+              ${camp.highlights.map((h) => `<li><span>✦</span><em>${h}</em></li>`).join('')}
+            </ul>
+          ` : ''}
+
+          <div class="camp-spec-strip">
+            <div class="camp-spec-box">
+              <span>长图分辨率</span>
+              <strong>${camp.specs.longRes}</strong>
+            </div>
+            <div class="camp-spec-box">
+              <span>横版拆解图</span>
+              <strong>${camp.specs.spreadRes}</strong>
+            </div>
+            <div class="camp-spec-box">
+              <span>视觉调性</span>
+              <strong>${camp.specs.tone}</strong>
+            </div>
+          </div>
+
+          <div class="camp-controls-row">
+            <div class="camp-mode-tabs" role="tablist" aria-label="视图模式切换">
+              <button type="button" class="mode-btn active" data-mode="long">长图滚览</button>
+              <button type="button" class="mode-btn" data-mode="spread">横版平铺拆解</button>
+            </div>
+            <div class="camp-right-actions">
+              <button type="button" class="campaign-action-btn camp-autoscroll-btn">▶ 自动巡航</button>
+              <button type="button" class="campaign-action-btn camp-lightbox-btn">全屏放大</button>
+            </div>
           </div>
         </div>
 
-        <div class="camp-card-foot">
-          <span class="camp-res-label">${camp.long.res}</span>
-          <div class="camp-progress-inline">
-            <div class="long-progress-track"><div class="long-progress-fill"></div></div>
-            <span class="long-scroll-pct">0%</span>
+        <div class="camp-stage-col">
+          <div class="camp-viewport-wrap">
+            <!-- Stacked GPU Layers: ZERO display:none re-decode stutter! -->
+            <div class="camp-view-layer campaign-long-viewport is-active" data-panel="long">
+              <img src="${camp.long.view}" alt="${camp.title} 竖版长图" decoding="async" />
+            </div>
+
+            <div class="camp-view-layer campaign-spread-view" data-panel="spread">
+              <img src="${camp.spread.thumb}" alt="${camp.title} 横版平铺拆解" decoding="async" />
+            </div>
+          </div>
+
+          <div class="camp-card-foot">
+            <span class="camp-res-label">${camp.long.res}</span>
+            <div class="camp-progress-inline">
+              <div class="long-progress-track"><div class="long-progress-fill"></div></div>
+              <span class="long-scroll-pct">0%</span>
+            </div>
           </div>
         </div>
       </article>
