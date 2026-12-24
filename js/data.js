@@ -144,7 +144,7 @@ window.PORTFOLIO_DATA = {
         '活动玩法区：音浪打碟试炼 / 零号空洞双倍 / 邦布盲盒机卡片化排布'
       ],
       specs: {
-        longRes: '917 × 3955',
+        longRes: '917 × 3914',
         spreadRes: '1836 × 2000',
         tone: '荧光黄橘 · 潮酷街头'
       },
@@ -155,9 +155,9 @@ window.PORTFOLIO_DATA = {
         label: '横版双列平铺拆解'
       },
       long: {
-        view: 'assets/thumb/zzz-long-view.jpg',
-        full: 'assets/full/zzz-long.jpg',
-        res: '竖版长图 · 917 × 3955',
+        view: 'assets/thumb/zzz-long-view.jpg?v=2',
+        full: 'assets/full/zzz-long.jpg?v=2',
+        res: '竖版长图 · 917 × 3914',
         label: '竖版沉浸长图'
       }
     },
