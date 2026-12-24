@@ -130,7 +130,6 @@ window.PORTFOLIO_DATA = {
   campaigns: [
     {
       id: 'zzz-nitro-beat',
-      featured: true,
       code: '02-A',
       game: '绝区零 ZENLESS ZONE ZERO',
       pill: '商业化活动长图',
@@ -138,11 +137,6 @@ window.PORTFOLIO_DATA = {
       title: '燃油音浪夜 · 第六街黑胶狂欢季',
       subtitle: 'ZENLESS ZONE ZERO // NITRO BEAT 2026',
       desc: '潮酷霓虹街头风商业化运营长图与双列平铺拆解。以黑胶荧光黄、炽烈橘与赛博粉青构筑高辨识度新艾利都派对氛围，完整串联 S 级柏妮思返场主视觉、5.3 折特惠礼盒阶梯、累充邦布满赠进度条及三大限时玩法模块，兼顾强商业转化层级与潮流视觉冲击。',
-      highlights: [
-        '主视觉冲击：S 级柏妮思返场 × 荧光街潮字效破版构图',
-        '商业化转化：¥68 / ¥30 / ¥18 阶梯礼盒 + 4 档累充邦布进度条',
-        '活动玩法区：音浪打碟试炼 / 零号空洞双倍 / 邦布盲盒机卡片化排布'
-      ],
       specs: {
         longRes: '917 × 3914',
         spreadRes: '1836 × 2000',
@@ -162,8 +156,35 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
-      id: 'lol-spirit-blossom',
+      id: 'genshin-lantern-rite',
       code: '02-B',
+      game: '原神 GENSHIN IMPACT',
+      pill: '海灯节运营长图',
+      pillTheme: 'jade',
+      title: '岁华映宵 · 璃月海灯节特别活动',
+      subtitle: 'GENSHIN IMPACT // LANTERN RITE 2026',
+      desc: '东方雅韵国风海灯节主题运营长图与双列平铺拆解。以墨青鎏金、宣纸米白与朱红印章构建虚实交错的节庆呼吸节奏，完整串联闲云仙鹤主视觉、十连/四星自选/衣装 8 折礼遇、仙缘祈愿璃月群像及四大海灯节雅戏玩法与七日签到。',
+      specs: {
+        longRes: '357 × 2000',
+        spreadRes: '762 × 1079',
+        tone: '墨青宣白 · 琉璃鎏金'
+      },
+      spread: {
+        thumb: 'assets/thumb/genshin-spread.jpg',
+        full: 'assets/full/genshin-spread.jpg',
+        res: '横版拆解图 · 762 × 1079',
+        label: '横版双列平铺拆解'
+      },
+      long: {
+        view: 'assets/thumb/genshin-long-view.jpg',
+        full: 'assets/full/genshin-long.jpg',
+        res: '竖版长图 · 357 × 2000',
+        label: '竖版沉浸长图'
+      }
+    },
+    {
+      id: 'lol-spirit-blossom',
+      code: '02-C',
       game: '英雄联盟 LEAGUE OF LEGENDS',
       pill: '版本活动长图',
       pillTheme: 'magenta',
@@ -190,7 +211,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'valorant-rift-vanguard',
-      code: '02-C',
+      code: '02-D',
       game: '无畏契约 VALORANT ESPORTS',
       pill: '电竞赛事长图',
       pillTheme: 'flame',

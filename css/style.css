@@ -1679,6 +1679,7 @@ main, header, footer {
 .campaign-dual-card.camp-magenta::before { background: linear-gradient(90deg, var(--magenta), var(--violet), var(--cyan)); }
 .campaign-dual-card.camp-flame::before { background: linear-gradient(90deg, var(--flame), var(--gold), var(--magenta)); }
 .campaign-dual-card.camp-gold::before { background: linear-gradient(90deg, var(--gold), var(--flame), var(--cyan)); }
+.campaign-dual-card.camp-jade::before { background: linear-gradient(90deg, #2ed8b6, #ffd026, #ff5526); }
 .campaign-dual-card:hover { border-color: rgba(255, 107, 43, 0.42); }
 
 .camp-info-col,
@@ -1763,6 +1764,7 @@ main, header, footer {
 }
 .camp-magenta .camp-game-eyebrow { color: #ff77b7; }
 .camp-gold .camp-game-eyebrow { color: var(--gold); }
+.camp-jade .camp-game-eyebrow { color: #5ef2d6; }
 
 .camp-type-pill {
   padding: 4px 12px;
@@ -1784,6 +1786,11 @@ main, header, footer {
   color: #ffe37a;
   background: rgba(255, 208, 38, 0.16);
   border: 1px solid rgba(255, 208, 38, 0.5);
+}
+.camp-pill-jade {
+  color: #7efae0;
+  background: rgba(46, 216, 182, 0.16);
+  border: 1px solid rgba(46, 216, 182, 0.48);
 }
 
 .camp-card-title {
