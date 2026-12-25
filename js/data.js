@@ -156,30 +156,30 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
-      id: 'genshin-lantern-rite',
+      id: 'hok-shanhe-ruhua',
       code: '02-B',
-      game: '原神 GENSHIN IMPACT',
-      pill: '国风节庆长图',
+      game: '王者荣耀 HONOR OF KINGS',
+      pill: '国风文创长图',
       pillTheme: 'jade',
-      title: '岁华映宵 · 璃月海灯节特别企划',
-      subtitle: 'LIYUE LANTERN RITE // VER 5.4 · 2026',
-      desc: '全长 8,400 px 的璃月海灯节国风二次元运营长图与双列平铺拆解。以黛青墨绿、宣纸暖白与朱红鎏金构建典雅东方画卷，完整串联闲云仙鹤主视觉、岁华十连与自选璃月四星礼遇、双期五星祈愿群像及四大节庆雅戏玩法，疏朗大气且极具节庆仪式感。',
+      title: '山河入画 · 丹青非遗国风文创季',
+      subtitle: 'HONOR OF KINGS // CULTURAL HERITAGE · 2026',
+      desc: '全长 9,818 px 的大美中华丹青非遗国风运营长图与双列平铺拆解。以青绿黛墨、宣纸暖白与朱红鎏金构建千里江山画卷，完整串联青绿惊鸿主视觉、雅集三重礼遇（6元启匣/满赠折扇/满减返印）、李白·诗剑行等八大非遗国风名作陈列及四步入画七日签到玩法，古韵疏朗且层级清晰。',
       specs: {
-        longRes: '1500 × 8400',
-        spreadRes: '9378 × 13773',
-        tone: '黛青宣白 · 鎏金朱印'
+        longRes: '1500 × 9818',
+        spreadRes: '9369 × 15172',
+        tone: '青绿黛墨 · 宣白朱印'
       },
       spread: {
-        thumb: 'assets/thumb/genshin-spread.jpg?v=10',
-        full: 'assets/full/genshin-spread.jpg?v=10',
-        res: '横版拆解图 · 9378 × 13773',
+        thumb: 'assets/thumb/hok-spread.jpg?v=11',
+        full: 'assets/full/hok-spread.jpg?v=11',
+        res: '横版拆解图 · 9369 × 15172',
         label: '横版双列平铺拆解'
       },
       long: {
-        view: 'assets/full/genshin-long.jpg?v=10',
-        full: 'assets/full/genshin-long.jpg?v=10',
-        res: '竖版原图 · 1500 × 8400',
-        label: '竖版高清原图'
+        view: 'assets/full/hok-long.jpg?v=11',
+        full: 'assets/full/hok-long.jpg?v=11',
+        res: '竖版原图 · 1500 × 9818',
+        label: '竖版无损原图'
       }
     },
     {
